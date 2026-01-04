@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Ride</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Create Ride</h2>
+
+    <input id="source" placeholder="Source">
+    <input id="destination" placeholder="Destination">
+    <input id="time" placeholder="Time">
+    <input id="fare" placeholder="Total Fare">
+    <input id="seats" placeholder="Seats">
+
+    <button onclick="createRide()">Create Ride</button>
+  </div>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <!-- Your JS -->
+  <script src="firebase.js"></script>
+  <script src="driver.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CampusLink Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+
+  <!-- Background -->
+  <img 
+    class="bg-img"
+    src="https://i.pinimg.com/736x/00/01/9b/00019bf8767a8a0edc865826fbd46675.jpg"
+    alt="road background"
+  >
+
+  <div class="dashboard-container">
+    <h1>Welcome to CampusLink 🚗</h1>
+    <p>Choose how you want to continue</p>
+
+    <div class="role-cards">
+      <div class="role-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/194/194935.png">
+        <h3>I am a Driver</h3>
+        <p>Create a ride and share seats</p>
+        <button onclick="goDriver()">Continue</button>
+      </div>
+
+      <div class="role-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3103/3103446.png">
+        <h3>I am a Rider</h3>
+        <p>Join available rides</p>
+        <button onclick="goRider()">Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
